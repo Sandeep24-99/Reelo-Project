@@ -85,8 +85,21 @@ public class MyDemo {
 		}
 		
 		
-		//Clicking Next Button On Step4(No action needed)
+		////Uploading Logo and clicking on next button
 		Thread.sleep(2000);
+		//Uploading the logo
+		// Locate the upload file input
+		WebElement uploadInput = driver.findElement(By.xpath("//input[@id='logo-upload']"));
+
+		// Send the absolute file path
+		uploadInput.sendKeys("C:\\Users\\panig\\git\\repository\\ReeloProject\\src\\Images\\Logo.jpeg");
+		
+		Thread.sleep(3000);
+		//clicking on save button
+		driver.findElement(By.xpath("//span[text()='Save']")).click();
+		
+		//clicking on next button
+		Thread.sleep(3000);
 		WebElement nextButton4 = driver.findElement(By.xpath("//button[@type='submit']"));
 		nextButton4.click();
 		
